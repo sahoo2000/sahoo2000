@@ -188,6 +188,9 @@ can be reproduced from a single command.
 | Spatial statistics (Moran's I, neighbourhood enrichment, spatial hold-out) | Tissue architecture in AD cortex |
 | Ensemble learning (gradient boosting, random/extra trees, voting) + SHAP / LIME | Interpretable spatial cell-type classification |
 | Mixed-effects models, survival analysis, regularisation and cross-validation | Cohort and experimental-design analysis |
+| Workflow orchestration — Nextflow and Snakemake, containerised with Docker/Singularity | Reproducible end-to-end pipelines over terabyte-scale sequencing datasets |
+| HPC scheduling — SLURM job arrays, resource profiling, parallel and checkpointed execution | Assembly, binning, structure prediction and methylation calling at cluster scale |
+| GPU-accelerated deep learning (CUDA, PyTorch) | Training neural networks on raw nanopore current traces; AlphaFold structure inference |
 
 The through-line: **latent structure, dynamics, and inference under noise.** Nanopore traces are
 continuous, high-rate and noisy; metabolic models are dynamical systems constrained by physics;
@@ -255,6 +258,7 @@ insistence on validation I bring to biological data.
 ![Snakemake](https://img.shields.io/badge/Snakemake-039475?style=flat&logo=snakemake&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![SLURM](https://img.shields.io/badge/SLURM%20%2F%20HPC-2C3E50?style=flat)
+![CUDA](https://img.shields.io/badge/CUDA%20%2F%20GPU-76B900?style=flat&logo=nvidia&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
