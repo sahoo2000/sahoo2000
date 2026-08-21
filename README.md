@@ -70,12 +70,13 @@ SEA-AD brain cell atlas.
 
 ---
 
-### Sulfur metabolism in *Desulfovibrio* — TU Munich (2023–2025)
+### Impact of *Desulfovibrio* spp. and sulfur metabolism on the pathogenesis of chronic intestinal inflammation and colitis-associated cancer
 
-Doctoral research within CRC 1371, on **colitis-associated cancer**: how diet expands
-hydrogen-sulfide-producing *Desulfovibrio* in the gut, and how that shifts chronic intestinal
-inflammation toward tumorigenesis. Presented as a talk at the Seeon Conference and the CRC 1371
-Annual Retreat.
+**Doctoral research · Technical University of Munich · CRC 1371 · 2023–2025**
+
+How diet expands hydrogen-sulfide-producing *Desulfovibrio* in the gut, and how that shifts
+chronic intestinal inflammation toward tumorigenesis. Presented as a talk at the Seeon Conference
+and the CRC 1371 Annual Retreat.
 
 All four strands below sit on the same organism and the same set of sulfur-pathway proteins,
 approached from a different level of description each time.
